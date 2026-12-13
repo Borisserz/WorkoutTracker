@@ -19,16 +19,13 @@
 		7D10EB46197D416C8A745D0B /* AppearanceModeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CD0A15197C64098B4E0305D /* AppearanceModeTests.swift */; };
 		92CA3F9EF84692B9D0AA8288 /* VersionManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60F9293A890CA5EDE1FD6CF6 /* VersionManagerTests.swift */; };
 		A11B22C33D4E5F60718293A11 /* HonestyWindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11B22C33D4E5F60718293A12 /* HonestyWindowTests.swift */; };
+		AC3CB9932F8176AB008A6777 /* WorkoutTrackerWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AC62B5672FCC5A640053AD14 /* WorkoutTrackerWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		AC55B4DF2FCA034F0081A8D1 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = AC55B4DE2FCA034F0081A8D1 /* FirebaseAppCheck */; };
 		AC55B4E92FCA2A790081A8D1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AC55B4E82FCA2A790081A8D1 /* PrivacyInfo.xcprivacy */; };
-		C33D44E5F60718293A0B61 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B64 /* PrivacyInfo.xcprivacy */; };
-		C33D44E5F60718293A0B62 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B65 /* PrivacyInfo.xcprivacy */; };
-		C33D44E5F60718293A0B63 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B66 /* PrivacyInfo.xcprivacy */; };
 		AC55B4EB2FCA3A130081A8D1 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = AC55B4EA2FCA3A130081A8D1 /* FirebaseAuth */; };
 		AC55B4F42FCAC45E0081A8D1 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = AC55B4F32FCAC45E0081A8D1 /* FirebaseFunctions */; };
 		AC90B40B2FCB7133004B8377 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = AC90B40A2FCB7133004B8377 /* GoogleSignIn */; };
 		AC90B4122FCB730C004B8377 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = AC90B4112FCB730C004B8377 /* GoogleService-Info.plist */; };
-		AC3CB9932F8176AB008A6777 /* WorkoutTrackerWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AC62B5672FCC5A640053AD14 /* WorkoutTrackerWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		ACA421B42F9E576B000F61A8 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = ACA421B32F9E576B000F61A8 /* FirebaseStorage */; };
 		ACDA5B9F2F06CF77007FF65F /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ACE68D0D2EFC421700FD186D /* WidgetKit.framework */; };
 		ACDA5BA02F06CF77007FF65F /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ACE68D0F2EFC421700FD186D /* SwiftUI.framework */; };
@@ -39,9 +36,14 @@
 		ACF45A212F9E43F800206681 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = ACF45A202F9E43F800206681 /* FirebaseFirestore */; };
 		ACF45A232F9E43F800206681 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = ACF45A222F9E43F800206681 /* FirebaseRemoteConfig */; };
 		B22C33D44E5F60718293A0B21 /* PreTestFlightHonestyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22C33D44E5F60718293A0B22 /* PreTestFlightHonestyTests.swift */; };
+		B2C3D4E5F60718293A4B5C6D /* AIResponseParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* AIResponseParsingTests.swift */; };
+		C0FFEE11A7B80910293A0C01 /* LocalizationCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FFEE11A7B80910293A0C02 /* LocalizationCatalogTests.swift */; };
 		C33D44E5F60718293A0B31 /* BodyHeatmapHitTestingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B32 /* BodyHeatmapHitTestingTests.swift */; };
 		C33D44E5F60718293A0B41 /* BestSessionRankingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B42 /* BestSessionRankingTests.swift */; };
 		C33D44E5F60718293A0B51 /* Wave1ProductionFixesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B52 /* Wave1ProductionFixesTests.swift */; };
+		C33D44E5F60718293A0B61 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B64 /* PrivacyInfo.xcprivacy */; };
+		C33D44E5F60718293A0B62 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B65 /* PrivacyInfo.xcprivacy */; };
+		C33D44E5F60718293A0B63 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B66 /* PrivacyInfo.xcprivacy */; };
 		C33D44E5F60718293A0B71 /* Wave2ProductionFixesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B72 /* Wave2ProductionFixesTests.swift */; };
 		C33D44E5F60718293A0B81 /* Wave3HealthAndFoodSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B82 /* Wave3HealthAndFoodSyncTests.swift */; };
 		C33D44E5F60718293A0B91 /* Wave4ProductionPolishTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0B92 /* Wave4ProductionPolishTests.swift */; };
@@ -49,8 +51,6 @@
 		C33D44E5F60718293A0BB1 /* Wave2SecurityAndDeletionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0BB2 /* Wave2SecurityAndDeletionTests.swift */; };
 		C33D44E5F60718293A0BC1 /* Wave3FunctionalityFixesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0BC2 /* Wave3FunctionalityFixesTests.swift */; };
 		C33D44E5F60718293A0BD1 /* Wave4UIAndLocalizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33D44E5F60718293A0BD2 /* Wave4UIAndLocalizationTests.swift */; };
-		B2C3D4E5F60718293A4B5C6D /* AIResponseParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* AIResponseParsingTests.swift */; };
-		C0FFEE11A7B80910293A0C01 /* LocalizationCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FFEE11A7B80910293A0C02 /* LocalizationCatalogTests.swift */; };
 		C3F81C26EAC348EB8FC229FA /* ImprovePassSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD6A05972714141ACF5DE83 /* ImprovePassSmokeTests.swift */; };
 		C4AC734CEE957EE512CD8D2F /* RestTimerManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8566D580B51101FBEAF5AA5B /* RestTimerManagerTests.swift */; };
 		C7F3D8A2507346BA995BA2BF /* AppReviewManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9815C46A3AB04BB4B2CE36D2 /* AppReviewManagerTests.swift */; };
@@ -143,9 +143,6 @@
 		AC3CB9AB2F81B127008A6777 /* WorkoutTrackerWatch-Watch-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "WorkoutTrackerWatch-Watch-App-Info.plist"; sourceTree = "<group>"; };
 		AC3CB9AC2F81B13A008A6777 /* WorkoutTrackerWatch Watch App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "WorkoutTrackerWatch Watch App.entitlements"; sourceTree = "<group>"; };
 		AC55B4E82FCA2A790081A8D1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		C33D44E5F60718293A0B64 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = PrivacyManifests/WatchApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		C33D44E5F60718293A0B65 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = PrivacyManifests/StatsWidget/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		C33D44E5F60718293A0B66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = PrivacyManifests/WorkoutTimerWidget/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		AC62B5642FCC5A640053AD14 /* WorkoutTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorkoutTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC62B5652FCC5A640053AD14 /* WorkoutTimerWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WorkoutTimerWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC62B5662FCC5A640053AD14 /* StatsWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StatsWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -155,9 +152,13 @@
 		ACE68D0D2EFC421700FD186D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		ACE68D0F2EFC421700FD186D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		B22C33D44E5F60718293A0B22 /* PreTestFlightHonestyTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreTestFlightHonestyTests.swift; sourceTree = "<group>"; };
+		C0FFEE11A7B80910293A0C02 /* LocalizationCatalogTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LocalizationCatalogTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0B32 /* BodyHeatmapHitTestingTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BodyHeatmapHitTestingTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0B42 /* BestSessionRankingTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BestSessionRankingTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0B52 /* Wave1ProductionFixesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave1ProductionFixesTests.swift; sourceTree = "<group>"; };
+		C33D44E5F60718293A0B64 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = PrivacyManifests/WatchApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C33D44E5F60718293A0B65 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = PrivacyManifests/StatsWidget/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C33D44E5F60718293A0B66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = PrivacyManifests/WorkoutTimerWidget/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		C33D44E5F60718293A0B72 /* Wave2ProductionFixesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave2ProductionFixesTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0B82 /* Wave3HealthAndFoodSyncTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave3HealthAndFoodSyncTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0B92 /* Wave4ProductionPolishTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave4ProductionPolishTests.swift; sourceTree = "<group>"; };
@@ -165,7 +166,6 @@
 		C33D44E5F60718293A0BB2 /* Wave2SecurityAndDeletionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave2SecurityAndDeletionTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0BC2 /* Wave3FunctionalityFixesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave3FunctionalityFixesTests.swift; sourceTree = "<group>"; };
 		C33D44E5F60718293A0BD2 /* Wave4UIAndLocalizationTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Wave4UIAndLocalizationTests.swift; sourceTree = "<group>"; };
-		C0FFEE11A7B80910293A0C02 /* LocalizationCatalogTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LocalizationCatalogTests.swift; sourceTree = "<group>"; };
 		DCC4E71E0628C8F616ACDE3C /* UnitsManagerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnitsManagerTests.swift; sourceTree = "<group>"; };
 		E7A1B2C3D4E5F60718293A02 /* WatchConnectivityTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchConnectivityTests.swift; sourceTree = "<group>"; };
 		E8B2C3D4E5F60718293A0B02 /* SisterAppsCatalogTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SisterAppsCatalogTests.swift; sourceTree = "<group>"; };
@@ -189,7 +189,7 @@
 				DataLayer/LocalDB/exercises_es.json,
 				DataLayer/LocalDB/exercises_fr.json,
 				DataLayer/LocalDB/exercises_it.json,
-				DataLayer/LocalDB/exercises_pt-PT.json,
+				"DataLayer/LocalDB/exercises_pt-PT.json",
 				DataLayer/LocalDB/exercises_ru.json,
 				DataLayer/LocalDB/exercises.json,
 				DataLayer/Models/AIChatModels.swift,
@@ -814,7 +814,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "WorkoutTrackerWatch Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "WorkoutTrackerWatch-Watch-App-Info.plist";
@@ -849,7 +849,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "WorkoutTrackerWatch Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "WorkoutTrackerWatch-Watch-App-Info.plist";
@@ -884,7 +884,7 @@
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_ENTITLEMENTS = StatsWidgetExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = StatsWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = StatsWidget;
@@ -915,7 +915,7 @@
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_ENTITLEMENTS = StatsWidgetExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = StatsWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = StatsWidget;
@@ -1075,7 +1075,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = WorkoutTracker/WorkoutTracker.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				DEVELOPMENT_TEAM = LSCCP92LMG;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -1115,7 +1115,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = WorkoutTracker/WorkoutTracker.Release.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				DEVELOPMENT_TEAM = LSCCP92LMG;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -1155,7 +1155,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkoutTimerWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkoutTimerWidget;
@@ -1186,7 +1186,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkoutTimerWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkoutTimerWidget;
